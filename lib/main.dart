@@ -86,6 +86,10 @@ class _MyHomePageState extends State<MyHomePage> {
               'Login',
               style: Theme.of(context).textTheme.headlineMedium,
             ),
+             Text(
+              'signup',
+              style: Theme.of(context).textTheme.headlineMedium,
+            ),
           ],
         ),
       ),
